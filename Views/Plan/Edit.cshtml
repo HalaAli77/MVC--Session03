@@ -1,0 +1,36 @@
+@model UpdatePlanViewModel
+
+<h1>@ViewData["Title"]</h1>
+
+<form asp-action="Edit" asp-route-id="@Model.Id" method="post">
+    <input type="hidden" asp-for="Id" />
+
+    <div asp-validation-summary="ModelOnly" class="error"></div>
+
+    <div class="form-group">
+        <label asp-for="PlanName"></label>
+        <input asp-for="PlanName" readonly />
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Description"></label>
+        <input asp-for="Description" />
+        <span asp-validation-for="Description" class="error"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="DurationDays"></label>
+        <input asp-for="DurationDays" />
+        <span asp-validation-for="DurationDays" class="error"></span>
+        <small>Maximum allowed: @ViewBag.MaxDays days</small>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Price"></label>
+        <input asp-for="Price" />
+        <span asp-validation-for="Price" class="error"></span>
+    </div>
+
+    <button type="submit">Save Changes</button>
+    <a asp-action="Index">Cancel</a>
+</form>

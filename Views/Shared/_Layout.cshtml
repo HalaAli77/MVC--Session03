@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Gym Management</title>
+    <link rel="stylesheet" href="~/css/site.css" />
+</head>
+<body>
+    <header>
+        <div class="container">
+            <a class="brand" asp-controller="Plan" asp-action="Index">Gym Management</a>
+            <nav>
+                <a asp-controller="Plan" asp-action="Index">Plans</a>
+                <a asp-controller="Plan" asp-action="Create">Create Plan</a>
+            </nav>
+        </div>
+    </header>
+    <main class="container">
+        @RenderBody()
+    </main>
+    <footer class="container">
+        Gym Management MVC - Session 03 Practice
+    </footer>
+</body>
+</html>

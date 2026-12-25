@@ -1,0 +1,35 @@
+@model Plan
+
+<h1>Create Plan</h1>
+
+<form asp-action="Create" method="post">
+    <div asp-validation-summary="ModelOnly" class="error"></div>
+
+    <div class="form-group">
+        <label asp-for="Name"></label>
+        <input asp-for="Name" />
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Description"></label>
+        <input asp-for="Description" />
+    </div>
+
+    <div class="form-group">
+        <label asp-for="DurationDays"></label>
+        <input asp-for="DurationDays" />
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Price"></label>
+        <input asp-for="Price" />
+    </div>
+
+    <div class="form-group">
+        <label asp-for="IsActive">Active</label>
+        <input asp-for="IsActive" />
+    </div>
+
+    <button type="submit">Create</button>
+    <a asp-action="Index">Cancel</a>
+</form>
